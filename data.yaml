@@ -1,0 +1,21 @@
+# Roboflow "Cat Breeds" v3 (CC BY 4.0), YOLOv8 export, unzipped into datasets/cat-breeds
+# https://universe.roboflow.com/cat-breed/cat-breeds-2n7zk
+path: datasets/cat-breeds
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 12
+names:
+  - Abyssinian
+  - Bengal
+  - Birman
+  - Bombay
+  - British_Shorthair
+  - Egyptian_Mau
+  - Maine_Coon
+  - Persian
+  - Ragdoll
+  - Russian_Blue
+  - Siamese
+  - Sphynx
